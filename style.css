@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 20px;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background: url(images/toDoListBackGround.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+}
+
+#card{
+    width: 27%;
+    height: 650px;
+    border: 1px solid rgba(239, 30, 180, 0.3);
+    padding: 40px;
+    background-color: rgba(41, 22, 105, 0.6);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+h1{
+    text-align: center;
+    color:white;
+    text-shadow: 5px 5px 10px black;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+#input_container{
+    background-color: inherit;
+    gap: 10px;
+    border-radius: 15px;
+}
+
+#input_container input{
+    width: 72%;
+    border: rgb(255,255,255,0.3);
+    background-color: rgb(255,255,255,0.1);
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+}
+
+#input::placeholder{
+    color: rgb(255,255,255,0.6);
+}
+#input:focus{
+    outline: none;
+    border: none;
+}
+
+#AddBtn{
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(255,255,255,0.1);
+    color: rgb(255,255,255,0.6);
+    font-size: 20px;
+    font-weight: bold;
+    border-color: rgb(255,255,255,0.8ss);
+}
+
+.task{
+    font-size: 25px;
+}
+#AddBtn:hover{
+    cursor: pointer;
+}
+
+.toDoContainer{
+    display: flex;
+    justify-content: space-between;
+   background-color: rgb(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    color:white;
+    border: 2px solid  rgb(255,255,255,0.1);
+}
+
+#task_container{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    overflow-y: auto;
+}
+#task_container::-webkit-scrollbar{
+    display: none;
+}
+
+.deleteButton{
+    color:rgba(255,255,255,0.6);
+    background: transparent;
+    border: 0;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 0.2ch;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 10px 20px;
+    background-color:rgba(34, 3, 63, 0.3);
+}
+
+
+
+
+
+
